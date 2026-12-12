@@ -1,7 +1,7 @@
 {
   "$schema": "https://jmill.github.io/modelmonitor/schema.json",
   "version": "1",
-  "generated_at": "2026-12-11T09:14:35.457Z",
+  "generated_at": "2026-12-12T09:12:54.335Z",
   "providers": {
     "anthropic": {
       "families": {
@@ -1253,6 +1253,31 @@
     },
     "openai": {
       "families": {
+        "gpt-4.1": {
+          "recommended": "gpt-4.1",
+          "all": [
+            {
+              "id": "gpt-4.1-mini",
+              "created_at": "2025-04-10T20:49:33.000Z",
+              "deprecated": false
+            },
+            {
+              "id": "gpt-4.1-mini-2025-04-14",
+              "created_at": "2025-04-10T20:39:07.000Z",
+              "deprecated": false
+            },
+            {
+              "id": "gpt-4.1",
+              "created_at": "2025-04-10T20:22:22.000Z",
+              "deprecated": false
+            },
+            {
+              "id": "gpt-4.1-2025-04-14",
+              "created_at": "2025-04-10T20:09:06.000Z",
+              "deprecated": false
+            }
+          ]
+        },
         "gpt-5": {
           "recommended": "gpt-5.6-luna",
           "all": [
@@ -1365,71 +1390,6 @@
               "id": "gpt-5.1-2025-11-13",
               "created_at": "2025-11-10T18:45:53.000Z",
               "deprecated": false
-            },
-            {
-              "id": "gpt-5-pro",
-              "created_at": "2025-10-03T05:37:02.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-5-pro-2025-10-06",
-              "created_at": "2025-10-03T05:35:07.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-5-nano",
-              "created_at": "2025-08-05T20:39:44.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-5-nano-2025-08-07",
-              "created_at": "2025-08-05T20:38:23.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-5-mini",
-              "created_at": "2025-08-05T20:32:08.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-5-mini-2025-08-07",
-              "created_at": "2025-08-05T20:31:07.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-5",
-              "created_at": "2025-08-05T20:29:37.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-5-2025-08-07",
-              "created_at": "2025-08-01T19:09:20.000Z",
-              "deprecated": false
-            }
-          ]
-        },
-        "o-series": {
-          "recommended": "o3-pro-2025-06-10",
-          "all": [
-            {
-              "id": "o3-pro-2025-06-10",
-              "created_at": "2025-06-05T23:39:21.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "o3-pro",
-              "created_at": "2025-05-28T23:35:49.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "o3",
-              "created_at": "2025-04-09T19:01:48.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "o3-2025-04-16",
-              "created_at": "2025-04-08T17:28:21.000Z",
-              "deprecated": false
             }
           ]
         },
@@ -1462,31 +1422,6 @@
               "deprecated": false
             }
           ]
-        },
-        "gpt-4.1": {
-          "recommended": "gpt-4.1",
-          "all": [
-            {
-              "id": "gpt-4.1-mini",
-              "created_at": "2025-04-10T20:49:33.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-4.1-mini-2025-04-14",
-              "created_at": "2025-04-10T20:39:07.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-4.1",
-              "created_at": "2025-04-10T20:22:22.000Z",
-              "deprecated": false
-            },
-            {
-              "id": "gpt-4.1-2025-04-14",
-              "created_at": "2025-04-10T20:09:06.000Z",
-              "deprecated": false
-            }
-          ]
         }
       },
       "unclassified": [
@@ -1494,14 +1429,18 @@
         "gpt-6-astra",
         "gpt-6-astra-healthcare",
         "gpt-6-luna",
+        "gpt-6-luna-healthcare",
         "gpt-6-sol",
         "gpt-6.1-sol",
         "gpt-6.1-sol-healthcare",
         "gpt-6.1-terra",
+        "gpt-6.1-terra-healthcare",
         "gpt-6.2-astra",
         "gpt-6.2-astra-healthcare",
         "gpt-6.2-sol",
         "gpt-6.2-sol-healthcare",
+        "gpt-6.3-astra",
+        "gpt-6.3-astra-healthcare",
         "gpt-live-1",
         "gpt-live-1.1"
       ]
